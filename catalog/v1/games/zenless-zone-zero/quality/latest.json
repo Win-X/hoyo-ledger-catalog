@@ -1,11 +1,11 @@
 {
   "errors": [],
   "gameId": "zenless-zone-zero",
-  "generatedAtUtc": "2026-11-29T04:15:31.000Z",
+  "generatedAtUtc": "2026-11-30T04:15:31.000Z",
   "metrics": {
     "entries": 94,
-    "unresolvedTitles": 8,
-    "verifiedTitles": 86
+    "unresolvedTitles": 6,
+    "verifiedTitles": 88
   },
   "schemaVersion": 1,
   "status": "passed",
