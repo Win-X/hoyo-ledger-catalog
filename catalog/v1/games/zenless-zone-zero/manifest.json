@@ -1,12 +1,12 @@
 {
   "gameId": "zenless-zone-zero",
-  "generatedAtUtc": "2026-12-02T04:15:51.000Z",
+  "generatedAtUtc": "2026-12-03T04:15:51.000Z",
   "packages": [
     {
-      "byteLength": 128791,
-      "contentSha256": "4394857d10a97dc5633cdf26c4918a0853aa86f6db702111f2395c237ee9e2e1",
-      "path": "objects/b892874fbcb1e76b9f5dbda7e42fda5b355a3564d40506015274df88f0bc79cf.json",
-      "sha256": "b892874fbcb1e76b9f5dbda7e42fda5b355a3564d40506015274df88f0bc79cf"
+      "byteLength": 130454,
+      "contentSha256": "698110c1d0fc979b3e5ff8c1412922d10e0d008f399bd744423f48a7b2248751",
+      "path": "objects/babf694ea29c7bb39a5733cdd9ce23205a671205c3b570634deb999a8bf674b8.json",
+      "sha256": "babf694ea29c7bb39a5733cdd9ce23205a671205c3b570634deb999a8bf674b8"
     }
   ],
   "qualityPath": "quality/latest.json",
