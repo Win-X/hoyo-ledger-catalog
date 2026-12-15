@@ -1,11 +1,11 @@
 {
   "errors": [],
   "gameId": "genshin-impact",
-  "generatedAtUtc": "2026-12-14T03:15:01.000Z",
+  "generatedAtUtc": "2026-12-15T03:15:35.000Z",
   "metrics": {
-    "entries": 227,
-    "unresolvedTitles": 0,
-    "verifiedTitles": 227
+    "entries": 231,
+    "unresolvedTitles": 1,
+    "verifiedTitles": 230
   },
   "schemaVersion": 1,
   "status": "passed",
