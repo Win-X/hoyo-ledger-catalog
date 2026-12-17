@@ -1,12 +1,12 @@
 {
   "gameId": "genshin-impact",
-  "generatedAtUtc": "2026-12-16T03:15:35.000Z",
+  "generatedAtUtc": "2026-12-17T03:15:56.000Z",
   "packages": [
     {
-      "byteLength": 332288,
-      "contentSha256": "ef51e0513f3d038c73e6370a311ee33106e6cc696a572b8d75cec6511a36ac4c",
-      "path": "objects/7ea98d745e45ebb291e3c91ac8e277d190d065f4fe43aba71959577dd9edc933.json",
-      "sha256": "7ea98d745e45ebb291e3c91ac8e277d190d065f4fe43aba71959577dd9edc933"
+      "byteLength": 332533,
+      "contentSha256": "5dbe7e41debc64d3c550b4063e5282d489f0ae02562547b36889fbfd094bdeb0",
+      "path": "objects/33020f54de16f3c120ca76a344b41f281d4393e15521a1102c90aaf63e735952.json",
+      "sha256": "33020f54de16f3c120ca76a344b41f281d4393e15521a1102c90aaf63e735952"
     }
   ],
   "qualityPath": "quality/latest.json",
