@@ -1,11 +1,11 @@
 {
   "errors": [],
   "gameId": "honkai-star-rail",
-  "generatedAtUtc": "2026-12-22T03:35:56.000Z",
+  "generatedAtUtc": "2026-12-23T03:35:56.000Z",
   "metrics": {
     "entries": 140,
-    "unresolvedTitles": 6,
-    "verifiedTitles": 134
+    "unresolvedTitles": 4,
+    "verifiedTitles": 136
   },
   "schemaVersion": 1,
   "status": "passed",
