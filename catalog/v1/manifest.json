@@ -1,7 +1,7 @@
 {
   "games": [
     {
-      "contentSha256": "5dbe7e41debc64d3c550b4063e5282d489f0ae02562547b36889fbfd094bdeb0",
+      "contentSha256": "1cc63120e45523930879103893c30fc447ae548895e50b6ab349736d9615071f",
       "gameId": "genshin-impact",
       "manifestPath": "games/genshin-impact/manifest.json"
     },
@@ -16,7 +16,7 @@
       "manifestPath": "games/zenless-zone-zero/manifest.json"
     }
   ],
-  "generatedAtUtc": "2026-12-23T03:35:56.000Z",
+  "generatedAtUtc": "2026-12-24T03:15:56.000Z",
   "packages": [
     {
       "byteLength": 625465,
