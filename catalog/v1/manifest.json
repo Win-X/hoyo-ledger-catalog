@@ -11,12 +11,12 @@
       "manifestPath": "games/honkai-star-rail/manifest.json"
     },
     {
-      "contentSha256": "f5ac1ea265939dcc5a37f5748914603708164df4cc2fa021ec19bd0e9e729763",
+      "contentSha256": "58c118b3d6c4414a065f68aaea33fa042c133d17e0e3902e86150eeba4024e7a",
       "gameId": "zenless-zone-zero",
       "manifestPath": "games/zenless-zone-zero/manifest.json"
     }
   ],
-  "generatedAtUtc": "2026-12-31T03:15:41.000Z",
+  "generatedAtUtc": "2026-12-31T04:15:41.000Z",
   "packages": [
     {
       "byteLength": 625465,
