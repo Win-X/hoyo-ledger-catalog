@@ -6,7 +6,7 @@
       "manifestPath": "games/genshin-impact/manifest.json"
     },
     {
-      "contentSha256": "880eea9457aa565ef12c4db276fac0e46eab33aede3b0d46e41d8790543e1c11",
+      "contentSha256": "b47563e25410a1e513c08fd796de1cc6134e4bbf95364ec6c90cfec1977c3d41",
       "gameId": "honkai-star-rail",
       "manifestPath": "games/honkai-star-rail/manifest.json"
     },
@@ -16,7 +16,7 @@
       "manifestPath": "games/zenless-zone-zero/manifest.json"
     }
   ],
-  "generatedAtUtc": "2027-01-01T04:15:41.000Z",
+  "generatedAtUtc": "2027-01-02T03:35:41.000Z",
   "packages": [
     {
       "byteLength": 625465,

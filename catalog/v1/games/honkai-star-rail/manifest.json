@@ -1,12 +1,12 @@
 {
   "gameId": "honkai-star-rail",
-  "generatedAtUtc": "2026-12-26T03:35:56.000Z",
+  "generatedAtUtc": "2027-01-02T03:35:41.000Z",
   "packages": [
     {
       "byteLength": 218254,
-      "contentSha256": "880eea9457aa565ef12c4db276fac0e46eab33aede3b0d46e41d8790543e1c11",
-      "path": "objects/c7e39895fa7b5ae916945928e7ddbd43c50357d78779eca8c9c9e48aac0af84c.json",
-      "sha256": "c7e39895fa7b5ae916945928e7ddbd43c50357d78779eca8c9c9e48aac0af84c"
+      "contentSha256": "b47563e25410a1e513c08fd796de1cc6134e4bbf95364ec6c90cfec1977c3d41",
+      "path": "objects/b74734db400a476409b83bd5c53e5f4c1eac243201769a493c2c2b32679b0987.json",
+      "sha256": "b74734db400a476409b83bd5c53e5f4c1eac243201769a493c2c2b32679b0987"
     }
   ],
   "qualityPath": "quality/latest.json",
